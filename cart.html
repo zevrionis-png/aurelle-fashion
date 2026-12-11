@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Review your shopping bag and prepare your Aurelle Fashion order."
+  >
+
+  <meta name="theme-color" content="#FAF6F0">
+
+  <title>Shopping Bag | Aurelle Fashion</title>
+
+  <!-- GOOGLE FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS FILES -->
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body class="cart-page">
+
+  <!-- =====================================
+       ANNOUNCEMENT BAR
+  ====================================== -->
+
+  <div class="announcement-bar">
+    <p>Discover timeless style with Aurelle Fashion.</p>
+  </div>
+
+
+  <!-- =====================================
+       HEADER
+  ====================================== -->
+
+  <header class="site-header">
+
+    <div class="header-container">
+
+      <!-- LOGO -->
+      <a href="index.html" class="brand-logo" aria-label="Aurelle Fashion homepage">AURELLE<span>.</span></a>
+
+      <!-- DESKTOP NAVIGATION -->
+      <nav class="desktop-navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- HEADER ACTIONS -->
+      <div class="header-actions">
+
+        <button
+          type="button"
+          class="header-search-button"
+          aria-label="Open search"
+          data-search-open
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+        </button>
+
+        <a
+          href="cart.html"
+          class="header-cart-link header-cart-button active"
+          aria-label="Shopping bag"
+          aria-current="page"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 8h14l1 13H4L5 8Z"></path>
+            <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+          </svg>
+
+          <span class="cart-count" id="headerCartCount" data-cart-count>0</span>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle mobile-menu-button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- MOBILE NAVIGATION -->
+
+    <div class="mobile-navigation" data-mobile-menu>
+      <nav aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="shop.html" class="mobile-nav-link">Shop</a>
+        <a href="about.html" class="mobile-nav-link">Our Story</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+        <a href="cart.html" class="mobile-nav-link active">Shopping Bag</a>
+      </nav>
+    </div>
+
+  </header>
+
+
+  <!-- =====================================
+       SEARCH OVERLAY
+  ====================================== -->
+
+  <div class="search-overlay" data-search-overlay>
+
+    <div class="search-overlay-content">
+
+      <div class="search-overlay-header">
+
+        <h2>Search Aurelle</h2>
+
+        <button
+          type="button"
+          class="search-overlay-close"
+          aria-label="Close search"
+          data-search-close
+        >
+          ×
+        </button>
+
+      </div>
+
+      <form action="shop.html" method="GET" class="search-overlay-form">
+
+        <input
+          type="search"
+          name="search"
+          placeholder="What are you looking for?"
+          aria-label="Search products"
+          autocomplete="off"
+        >
+
+        <button type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+        </button>
+
+      </form>
+
+      <div class="search-suggestions">
+        <p>Explore dresses, tops, accessories and more.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =====================================
+       MAIN CONTENT
+  ====================================== -->
+
+  <main>
+
+    <section class="cart-section">
+
+      <div class="section-container">
+
+        <!-- PAGE HEADING -->
+
+        <div class="cart-page-heading">
+
+          <nav class="cart-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Shopping Bag</span>
+          </nav>
+
+          <span class="eyebrow">YOUR SELECTION</span>
+
+          <h1 class="cart-page-title">Your Shopping Bag</h1>
+
+          <p class="cart-page-description">
+            Review your selected pieces before
+            proceeding to checkout.
+          </p>
+
+        </div>
+
+
+        <!-- =====================================
+             CART LAYOUT
+             (cart.js hides this block when the bag is empty)
+        ====================================== -->
+
+        <div class="cart-layout" id="cartMain">
+
+          <!-- CART ITEMS -->
+
+          <div class="cart-items-section">
+
+            <div class="cart-items-header">
+              <h2>Shopping Bag</h2>
+              <span class="cart-items-count" id="cartItemsCount">0 items</span>
+            </div>
+
+            <div class="cart-items-list" id="cartItemsList">
+              <!-- Cart items generated by cart.js -->
+            </div>
+
+          </div>
+
+
+          <!-- ORDER SUMMARY -->
+
+          <aside class="cart-summary" id="cartSummary">
+
+            <h2 class="cart-summary-title">Order Summary</h2>
+
+            <div class="cart-summary-breakdown">
+
+              <div class="cart-summary-row">
+                <span>Subtotal</span>
+                <strong id="cartSubtotal">₦0</strong>
+              </div>
+
+              <div class="cart-summary-row">
+                <span>Shipping</span>
+                <strong id="cartShipping">₦0</strong>
+              </div>
+
+              <div class="cart-summary-row">
+                <span>Discount</span>
+                <strong id="cartDiscountAmount">₦0</strong>
+              </div>
+
+            </div>
+
+            <hr class="cart-summary-divider">
+
+            <div class="cart-summary-row cart-summary-total">
+              <span>Estimated Total</span>
+              <strong id="cartTotal">₦0</strong>
+            </div>
+
+            <p class="cart-shipping-note">
+              Shipping charges are calculated according
+              to your order and delivery location.
+            </p>
+
+
+            <!-- DISCOUNT CODE -->
+
+            <div class="cart-discount-section">
+
+              <h3 class="cart-discount-title">Have a discount code?</h3>
+
+              <form id="cartDiscountForm" class="cart-discount-form">
+
+                <input
+                  type="text"
+                  id="cartDiscountInput"
+                  name="discount"
+                  placeholder="Enter discount code"
+                  aria-label="Discount code"
+                  autocomplete="off"
+                >
+
+                <button type="submit">Apply</button>
+
+              </form>
+
+              <p
+                id="cartDiscountMessage"
+                class="cart-discount-message"
+                aria-live="polite"
+              ></p>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+
+            <div class="cart-summary-actions">
+
+              <a
+                href="checkout.html"
+                class="btn btn-primary"
+                id="cartCheckoutButton"
+              >
+                Proceed to Checkout
+                <span aria-hidden="true">→</span>
+              </a>
+
+            </div>
+
+            <a href="shop.html" class="cart-continue-shopping">
+              Continue Shopping
+            </a>
+
+            <p class="cart-security-note">
+              Your order details will be reviewed
+              during checkout.
+            </p>
+
+          </aside>
+
+        </div>
+
+
+        <!-- =====================================
+             EMPTY CART STATE
+             (cart.js shows this when the bag is empty)
+        ====================================== -->
+
+        <div class="cart-empty-state" id="cartEmptyState">
+
+          <div class="cart-empty-icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 8h14l1 13H4L5 8Z"></path>
+              <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+            </svg>
+          </div>
+
+          <span class="eyebrow">YOUR BAG IS WAITING</span>
+
+          <h2>Your shopping bag is empty.</h2>
+
+          <p>
+            You haven't added any pieces to your bag yet.
+            Explore our collection and find something
+            that suits your style.
+          </p>
+
+          <a href="shop.html" class="btn btn-primary">
+            Explore Collection
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SHOPPING BENEFITS
+    ====================================== -->
+
+    <section class="cart-benefits-section">
+
+      <div class="section-container">
+
+        <div class="cart-benefits-grid">
+
+          <div class="cart-benefit-item">
+
+            <span class="cart-benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"></path>
+              </svg>
+            </span>
+
+            <div>
+              <h3>Thoughtful Selection</h3>
+              <p>Discover carefully selected fashion pieces.</p>
+            </div>
+
+          </div>
+
+
+          <div class="cart-benefit-item">
+
+            <span class="cart-benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M3 7h11v9H3z"></path>
+                <path d="M14 10h4l3 3v3h-7z"></path>
+                <circle cx="7" cy="18" r="1.8"></circle>
+                <circle cx="17" cy="18" r="1.8"></circle>
+              </svg>
+            </span>
+
+            <div>
+              <h3>Delivery Information</h3>
+              <p>Review available delivery options at checkout.</p>
+            </div>
+
+          </div>
+
+
+          <div class="cart-benefit-item">
+
+            <span class="cart-benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 5h16v11H9l-5 4V5Z"></path>
+              </svg>
+            </span>
+
+            <div>
+              <h3>Customer Support</h3>
+              <p>Our contact page is available for enquiries.</p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-container">
+
+      <div class="footer-main">
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+
+          <a href="index.html" class="footer-logo">AURELLE<span>.</span></a>
+
+          <p>
+            Thoughtfully selected fashion for
+            modern expression. Discover pieces
+            that bring confidence to everyday style.
+          </p>
+
+          <div class="footer-social-links">
+            <a href="#" aria-label="Instagram" data-social-link="instagram">Instagram</a>
+            <a href="#" aria-label="Facebook" data-social-link="facebook">Facebook</a>
+            <a href="#" aria-label="TikTok" data-social-link="tiktok">TikTok</a>
+          </div>
+
+        </div>
+
+
+        <!-- SHOP LINKS -->
+
+        <div class="footer-column">
+
+          <h3>Shop</h3>
+
+          <ul>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html?category=Dresses">Dresses</a></li>
+            <li><a href="shop.html?category=Tops">Tops</a></li>
+            <li><a href="shop.html?category=Accessories">Accessories</a></li>
+          </ul>
+
+        </div>
+
+
+        <!-- INFORMATION -->
+
+        <div class="footer-column">
+
+          <h3>Information</h3>
+
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Shopping Bag</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div class="footer-column footer-contact">
+
+          <h3>Get in Touch</h3>
+
+          <p>
+            Have a question about a product or order?
+            We'd be glad to hear from you.
+          </p>
+
+          <a href="contact.html" class="footer-contact-link">
+            Contact our team →
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- FOOTER BOTTOM -->
+
+      <div class="footer-bottom">
+
+        <p>
+          © <span data-current-year>2026</span>
+          Aurelle Fashion. All rights reserved.
+        </p>
+
+        <p class="footer-credit">
+          Designed by ZEVRIONIS
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =====================================
+       BACK TO TOP
+  ====================================== -->
+
+  <button
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    data-back-to-top
+  >
+    ↑
+  </button>
+
+
+  <!-- =====================================
+       JAVASCRIPT FILES
+  ====================================== -->
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/global.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/cart.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1083 @@
+
+<!DOCTYPE html>
+<html lang="en-NG">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Explore product details and discover your next favourite piece at Aurelle Fashion."
+  >
+
+  <meta name="theme-color" content="#FAF6F0">
+
+  <title>Product Details | Aurelle Fashion</title>
+
+  <!-- GOOGLE FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS FILES -->
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/product.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body class="product-page">
+
+
+  <!-- =====================================
+       ANNOUNCEMENT BAR
+  ====================================== -->
+
+  <div class="announcement-bar">
+
+    <p>
+      Discover timeless style with Aurelle Fashion.
+    </p>
+
+  </div>
+
+
+  <!-- =====================================
+       HEADER
+  ====================================== -->
+
+  <header class="site-header">
+
+    <div class="section-container header-container">
+
+      <a href="index.html" class="site-logo">
+        AURELLE<span>.</span>
+      </a>
+
+
+      <!-- DESKTOP NAVIGATION -->
+
+      <nav class="desktop-navigation">
+
+        <a href="index.html">Home</a>
+
+        <a href="shop.html" class="active">
+          Shop
+        </a>
+
+        <a href="about.html">Our Story</a>
+
+        <a href="contact.html">Contact</a>
+
+      </nav>
+
+
+      <!-- HEADER ACTIONS -->
+
+      <div class="header-actions">
+
+        <button
+          type="button"
+          class="header-search-button"
+          aria-label="Open search"
+          data-search-open
+        >
+          Search
+        </button>
+
+
+        <a href="cart.html" class="header-cart">
+
+          Bag
+
+          <span
+            class="cart-count"
+            id="headerCartCount"
+            data-cart-count
+          >
+            0
+          </span>
+
+        </a>
+
+
+        <button
+          type="button"
+          class="mobile-menu-button"
+          aria-label="Open navigation menu"
+          data-menu-open
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- MOBILE NAVIGATION -->
+
+    <nav class="mobile-navigation" data-mobile-menu>
+
+      <a href="index.html">Home</a>
+
+      <a href="shop.html">Shop</a>
+
+      <a href="about.html">Our Story</a>
+
+      <a href="contact.html">Contact</a>
+
+      <a href="cart.html">Shopping Bag</a>
+
+    </nav>
+
+  </header>
+
+
+  <!-- =====================================
+       SEARCH OVERLAY
+  ====================================== -->
+
+  <div
+    class="search-overlay"
+    data-search-overlay
+    aria-hidden="true"
+  >
+
+    <div class="search-overlay-content">
+
+      <button
+        type="button"
+        class="search-close-button"
+        aria-label="Close search"
+        data-search-close
+      >
+        ×
+      </button>
+
+      <h2>What are you looking for?</h2>
+
+      <form action="shop.html" method="GET">
+
+        <input
+          type="search"
+          name="search"
+          placeholder="Search products..."
+          aria-label="Search products"
+        >
+
+        <button type="submit">
+          Search
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+
+  <!-- =====================================
+       MAIN CONTENT
+  ====================================== -->
+
+  <main>
+
+
+    <!-- =====================================
+         BREADCRUMB
+    ====================================== -->
+
+    <section class="product-breadcrumb-section">
+
+      <div class="section-container">
+
+        <nav class="product-breadcrumb" aria-label="Breadcrumb">
+
+          <a href="index.html">Home</a>
+
+          <span>/</span>
+
+          <a href="shop.html">Shop</a>
+
+          <span>/</span>
+
+          <span>Product Details</span>
+
+        </nav>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         PRODUCT DETAILS
+    ====================================== -->
+
+    <section class="product-details-section section-padding">
+
+      <div class="section-container">
+
+        <div class="product-details-layout">
+
+
+          <!-- =====================================
+               PRODUCT GALLERY
+          ====================================== -->
+
+          <div class="product-gallery">
+
+
+            <!-- MAIN IMAGE -->
+
+            <div class="product-main-image-wrapper">
+
+              <span
+                class="product-badge"
+                id="productBadge"
+                hidden
+              >
+                New Arrival
+              </span>
+
+              <img
+                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1000"
+                alt="Aurelle Fashion product"
+                class="product-main-image"
+                id="productMainImage"
+              >
+
+              <button
+                type="button"
+                class="product-image-zoom"
+                id="productImageZoom"
+                aria-label="View larger product image"
+              >
+                +
+              </button>
+
+            </div>
+
+
+            <!-- PRODUCT THUMBNAILS -->
+
+            <div
+              class="product-thumbnail-list"
+              id="productThumbnailList"
+            >
+
+              <!-- Thumbnails generated by product.js -->
+
+            </div>
+
+
+          </div>
+
+
+          <!-- =====================================
+               PRODUCT INFORMATION
+          ====================================== -->
+
+          <div class="product-information">
+
+
+            <!-- CATEGORY -->
+
+            <span
+              class="product-category"
+              id="productCategory"
+            >
+              Fashion
+            </span>
+
+
+            <!-- PRODUCT NAME -->
+
+            <h1
+              class="product-title"
+              id="productTitle"
+            >
+              Loading product...
+            </h1>
+
+
+            <!-- PRODUCT RATING -->
+
+            <div class="product-rating" id="productRating">
+
+              <span class="rating-stars" aria-hidden="true">
+                ★★★★★
+              </span>
+
+              <span class="rating-text">
+                Product details
+              </span>
+
+            </div>
+
+
+            <!-- PRODUCT PRICE -->
+
+            <div class="product-price-wrapper">
+
+              <span
+                class="product-current-price"
+                id="productCurrentPrice"
+              >
+                ₦0.00
+              </span>
+
+              <span
+                class="product-old-price"
+                id="productOldPrice"
+                hidden
+              >
+                ₦0.00
+              </span>
+
+              <span
+                class="product-discount"
+                id="productDiscount"
+                hidden
+              >
+                Sale
+              </span>
+
+            </div>
+
+
+            <!-- PRODUCT DESCRIPTION -->
+
+            <div
+              class="product-short-description"
+              id="productDescription"
+            >
+
+              <p>
+                Discover more about this piece.
+              </p>
+
+            </div>
+
+
+            <!-- PRODUCT AVAILABILITY -->
+
+            <div class="product-stock-wrapper">
+
+              <span
+                class="product-stock-indicator"
+                id="productStockIndicator"
+              ></span>
+
+              <span
+                class="product-stock-text"
+                id="productStockText"
+              >
+                Checking availability...
+              </span>
+
+            </div>
+
+
+            <!-- =====================================
+                 SIZE SELECTION
+            ====================================== -->
+
+            <div class="product-option-group">
+
+              <div class="product-option-heading">
+
+                <label>
+                  Select Size
+                </label>
+
+                <button
+                  type="button"
+                  class="size-guide-button"
+                  id="sizeGuideButton"
+                >
+                  Size Guide
+                </button>
+
+              </div>
+
+
+              <div
+                class="product-size-options"
+                id="productSizeOptions"
+              >
+
+                <!-- Sizes generated by product.js -->
+
+              </div>
+
+              <p
+                class="product-option-error"
+                id="sizeError"
+                aria-live="polite"
+              ></p>
+
+            </div>
+
+
+            <!-- =====================================
+                 COLOR SELECTION
+            ====================================== -->
+
+            <div class="product-option-group">
+
+              <div class="product-option-heading">
+
+                <label>
+                  Select Colour
+                </label>
+
+                <span
+                  class="selected-color-name"
+                  id="selectedColorName"
+                ></span>
+
+              </div>
+
+
+              <div
+                class="product-color-options"
+                id="productColorOptions"
+              >
+
+                <!-- Colors generated by product.js -->
+
+              </div>
+
+              <p
+                class="product-option-error"
+                id="colorError"
+                aria-live="polite"
+              ></p>
+
+            </div>
+
+
+            <!-- =====================================
+                 QUANTITY
+            ====================================== -->
+
+            <div class="product-option-group">
+
+              <label class="quantity-label">
+                Quantity
+              </label>
+
+              <div class="product-quantity-wrapper">
+
+                <button
+                  type="button"
+                  class="quantity-decrease"
+                  id="quantityDecrease"
+                  aria-label="Decrease quantity"
+                >
+                  −
+                </button>
+
+                <input
+                  type="number"
+                  id="productQuantity"
+                  class="product-quantity-input"
+                  value="1"
+                  min="1"
+                  max="20"
+                  aria-label="Product quantity"
+                >
+
+                <button
+                  type="button"
+                  class="quantity-increase"
+                  id="quantityIncrease"
+                  aria-label="Increase quantity"
+                >
+                  +
+                </button>
+
+              </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 PRODUCT ACTIONS
+            ====================================== -->
+
+            <div class="product-actions">
+
+              <button
+                type="button"
+                class="product-add-to-cart"
+                id="addToCartButton"
+              >
+                Add to Bag
+              </button>
+
+
+              <button
+                type="button"
+                class="product-buy-now"
+                id="buyNowButton"
+              >
+                Buy Now
+              </button>
+
+            </div>
+
+
+            <!-- PRODUCT MESSAGE -->
+
+            <div
+              class="product-feedback-message"
+              id="productFeedbackMessage"
+              aria-live="polite"
+            ></div>
+
+
+            <!-- =====================================
+                 PRODUCT BENEFITS
+            ====================================== -->
+
+            <div class="product-benefits">
+
+              <div class="product-benefit-item">
+
+                <span aria-hidden="true">◇</span>
+
+                <p>
+                  Carefully selected pieces
+                </p>
+
+              </div>
+
+
+              <div class="product-benefit-item">
+
+                <span aria-hidden="true">↗</span>
+
+                <p>
+                  Delivery information at checkout
+                </p>
+
+              </div>
+
+
+              <div class="product-benefit-item">
+
+                <span aria-hidden="true">♡</span>
+
+                <p>
+                  Thoughtful everyday style
+                </p>
+
+              </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 PRODUCT ACCORDIONS
+            ====================================== -->
+
+            <div class="product-information-accordions">
+
+
+              <!-- DESCRIPTION -->
+
+              <div class="product-accordion">
+
+                <button
+                  type="button"
+                  class="product-details-toggle"
+                  aria-expanded="true"
+                >
+
+                  <span>Description</span>
+
+                  <span aria-hidden="true">−</span>
+
+                </button>
+
+
+                <div class="product-details-content">
+
+                  <p id="productFullDescription">
+                    Product description will appear here.
+                  </p>
+
+                </div>
+
+              </div>
+
+
+              <!-- DETAILS -->
+
+              <div class="product-accordion">
+
+                <button
+                  type="button"
+                  class="product-details-toggle"
+                  aria-expanded="false"
+                >
+
+                  <span>Product Details</span>
+
+                  <span aria-hidden="true">+</span>
+
+                </button>
+
+
+                <div
+                  class="product-details-content"
+                  hidden
+                >
+
+                  <ul>
+
+                    <li>
+                      Carefully selected design
+                    </li>
+
+                    <li>
+                      Available sizes displayed above
+                    </li>
+
+                    <li>
+                      Product colour options displayed above
+                    </li>
+
+                    <li>
+                      Refer to product description for details
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+
+
+              <!-- SHIPPING -->
+
+              <div class="product-accordion">
+
+                <button
+                  type="button"
+                  class="product-details-toggle"
+                  aria-expanded="false"
+                >
+
+                  <span>Shipping Information</span>
+
+                  <span aria-hidden="true">+</span>
+
+                </button>
+
+
+                <div
+                  class="product-details-content"
+                  hidden
+                >
+
+                  <p>
+                    Available delivery options and applicable
+                    charges will be displayed during checkout.
+                  </p>
+
+                </div>
+
+              </div>
+
+
+              <!-- RETURNS -->
+
+              <div class="product-accordion">
+
+                <button
+                  type="button"
+                  class="product-details-toggle"
+                  aria-expanded="false"
+                >
+
+                  <span>Returns and Exchanges</span>
+
+                  <span aria-hidden="true">+</span>
+
+                </button>
+
+
+                <div
+                  class="product-details-content"
+                  hidden
+                >
+
+                  <p>
+                    Please contact the store for information
+                    about its return and exchange arrangements.
+                  </p>
+
+                </div>
+
+              </div>
+
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         RELATED PRODUCTS
+    ====================================== -->
+
+    <section class="related-products-section section-padding">
+
+      <div class="section-container">
+
+
+        <div class="section-heading centered-heading">
+
+          <span class="section-overline">
+            COMPLETE YOUR LOOK
+          </span>
+
+          <h2>
+            You may also like
+          </h2>
+
+          <p>
+            Explore more pieces from the Aurelle collection.
+          </p>
+
+        </div>
+
+
+        <div
+          class="related-products-grid"
+          id="relatedProductsGrid"
+        >
+
+          <!-- Related products generated by product.js -->
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SIZE GUIDE MODAL
+    ====================================== -->
+
+    <div
+      class="size-guide-modal"
+      id="sizeGuideModal"
+      aria-hidden="true"
+    >
+
+      <div class="size-guide-content">
+
+        <button
+          type="button"
+          class="size-guide-close"
+          id="sizeGuideClose"
+          aria-label="Close size guide"
+        >
+          ×
+        </button>
+
+
+        <span class="section-overline">
+          AURELLE SIZE GUIDE
+        </span>
+
+        <h2>Find your fit</h2>
+
+        <p>
+          Use this general guide to help select a size.
+          Actual measurements may vary by product.
+        </p>
+
+
+        <div class="size-guide-table-wrapper">
+
+          <table class="size-guide-table">
+
+            <thead>
+
+              <tr>
+
+                <th>Size</th>
+
+                <th>Bust</th>
+
+                <th>Waist</th>
+
+                <th>Hips</th>
+
+              </tr>
+
+            </thead>
+
+
+            <tbody>
+
+              <tr>
+                <td>XS</td>
+                <td>78–82 cm</td>
+                <td>60–64 cm</td>
+                <td>84–88 cm</td>
+              </tr>
+
+              <tr>
+                <td>S</td>
+                <td>82–86 cm</td>
+                <td>64–68 cm</td>
+                <td>88–92 cm</td>
+              </tr>
+
+              <tr>
+                <td>M</td>
+                <td>86–92 cm</td>
+                <td>68–74 cm</td>
+                <td>92–98 cm</td>
+              </tr>
+
+              <tr>
+                <td>L</td>
+                <td>92–98 cm</td>
+                <td>74–80 cm</td>
+                <td>98–104 cm</td>
+              </tr>
+
+              <tr>
+                <td>XL</td>
+                <td>98–104 cm</td>
+                <td>80–86 cm</td>
+                <td>104–110 cm</td>
+              </tr>
+
+              <tr>
+                <td>XXL</td>
+                <td>104–110 cm</td>
+                <td>86–92 cm</td>
+                <td>110–116 cm</td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+
+        <p class="size-guide-note">
+          This is a demonstration size guide.
+          Check individual product information before ordering.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- =====================================
+         IMAGE ZOOM MODAL
+    ====================================== -->
+
+    <div
+      class="product-image-modal"
+      id="productImageModal"
+      aria-hidden="true"
+    >
+
+      <button
+        type="button"
+        class="product-image-modal-close"
+        id="productImageModalClose"
+        aria-label="Close enlarged image"
+      >
+        ×
+      </button>
+
+      <img
+        src=""
+        alt="Enlarged product view"
+        id="productZoomedImage"
+      >
+
+    </div>
+
+
+  </main>
+
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-container">
+
+      <div class="footer-main">
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+
+          <a href="index.html" class="footer-logo">
+            AURELLE<span>.</span>
+          </a>
+
+          <p>
+            Thoughtfully selected fashion for
+            modern expression. Discover pieces
+            that bring confidence to everyday style.
+          </p>
+
+          <div class="footer-socials">
+
+            <a href="#" data-social-link="instagram">
+              Instagram
+            </a>
+
+            <a href="#" data-social-link="facebook">
+              Facebook
+            </a>
+
+            <a href="#" data-social-link="tiktok">
+              TikTok
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- SHOP LINKS -->
+
+        <div class="footer-column">
+
+          <h3>Shop</h3>
+
+          <ul>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html?category=Dresses">Dresses</a></li>
+            <li><a href="shop.html?category=Tops">Tops</a></li>
+            <li><a href="shop.html?category=Accessories">Accessories</a></li>
+          </ul>
+
+        </div>
+
+
+        <!-- INFORMATION -->
+
+        <div class="footer-column">
+
+          <h3>Information</h3>
+
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Shopping Bag</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div class="footer-column footer-contact">
+
+          <h3>Get in Touch</h3>
+
+          <p>
+            Have a question about a product or order?
+            We'd be glad to hear from you.
+          </p>
+
+          <a href="contact.html" class="footer-contact-link">
+            Contact our team →
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- FOOTER BOTTOM -->
+
+      <div class="footer-bottom">
+
+        <p>
+          © <span data-current-year>2026</span>
+          Aurelle Fashion. All rights reserved.
+        </p>
+
+        <p class="footer-credit">
+          Designed by ZEVRIONIS
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =====================================
+       BACK TO TOP
+  ====================================== -->
+
+  <button
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    data-back-to-top
+  >
+    ↑
+  </button>
+
+
+  <!-- =====================================
+       JAVASCRIPT FILES
+  ====================================== -->
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/global.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/product.js"></script>
+
+</body>
+
+</html>
+

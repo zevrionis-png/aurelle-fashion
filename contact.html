@@ -1,0 +1,645 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Get in touch with Aurelle Fashion for product enquiries, order assistance and customer support."
+  >
+
+  <title>Contact Us | Aurelle Fashion</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="contact-page" id="contactPage">
+
+  <!-- ANNOUNCEMENT BAR -->
+
+  <div class="announcement-bar">
+    <p>Complimentary delivery on orders above ₦150,000</p>
+  </div>
+
+
+  <!-- HEADER -->
+
+  <header class="site-header" id="siteHeader">
+
+    <div class="header-container">
+
+      <a href="index.html" class="brand-logo">
+        AURELLE<span>.</span>
+      </a>
+
+      <nav class="desktop-navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <a href="shop.html" class="header-shop-link">
+          Continue Shopping
+        </a>
+
+        <a href="cart.html" class="header-cart-link">
+          Bag
+          <span class="cart-count" id="headerCartCount">0</span>
+        </a>
+
+      </div>
+
+      <button
+        class="mobile-menu-toggle"
+        id="mobileMenuToggle"
+        type="button"
+        aria-label="Open navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <!-- CONTACT HERO -->
+
+    <section class="contact-hero">
+
+      <div class="container">
+
+        <div class="contact-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Contact</span>
+        </div>
+
+        <div class="contact-hero-content">
+
+          <span class="eyebrow">WE'RE HERE TO HELP</span>
+
+          <h1>
+            Let's start a<br>
+            <em>conversation.</em>
+          </h1>
+
+          <p>
+            Questions about a product, an order or our collection?
+            Send us a message. We'd be glad to assist.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION AND FORM -->
+
+    <section class="contact-section section-padding">
+
+      <div class="container">
+
+        <div class="contact-layout">
+
+          <!-- CONTACT INFORMATION -->
+
+          <div class="contact-information">
+
+            <span class="eyebrow">GET IN TOUCH</span>
+
+            <h2>
+              We'd love to<br>
+              <em>hear from you.</em>
+            </h2>
+
+            <p class="contact-intro">
+              Reach out for product questions, order updates,
+              delivery enquiries or general assistance.
+            </p>
+
+
+            <div class="contact-information-list">
+
+              <div class="contact-information-item">
+
+                <span class="contact-information-icon">✉</span>
+
+                <div>
+                  <h3>Email</h3>
+
+                  <a
+                    href="#"
+                    data-contact-email
+                  >
+                    Contact information coming soon
+                  </a>
+                </div>
+
+              </div>
+
+
+              <div class="contact-information-item">
+
+                <span class="contact-information-icon">◉</span>
+
+                <div>
+                  <h3>WhatsApp</h3>
+
+                  <a
+                    href="#"
+                    data-contact-whatsapp
+                  >
+                    Chat with our team
+                  </a>
+                </div>
+
+              </div>
+
+
+              <div class="contact-information-item">
+
+                <span class="contact-information-icon">⌖</span>
+
+                <div>
+                  <h3>Location</h3>
+                  <p>Serving customers across Nigeria.</p>
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <div class="contact-social-section">
+
+              <h3>Follow our world</h3>
+
+              <div class="contact-social-links">
+                <a href="#" data-social-link="instagram">Instagram</a>
+                <a href="#" data-social-link="facebook">Facebook</a>
+                <a href="#" data-social-link="tiktok">TikTok</a>
+              </div>
+
+            </div>
+
+
+            <div class="contact-information-note">
+              <span>✦</span>
+              <p>
+                For faster assistance with an existing order,
+                include your order reference in your message.
+              </p>
+            </div>
+
+          </div>
+
+
+          <!-- CONTACT FORM -->
+
+          <div class="contact-form-wrapper">
+
+            <div class="contact-form-heading">
+
+              <span class="eyebrow">SEND AN ENQUIRY</span>
+
+              <h2>How can we help?</h2>
+
+              <p>
+                Complete the form below and continue your enquiry
+                through WhatsApp.
+              </p>
+
+            </div>
+
+
+            <form id="contactForm" class="contact-form">
+
+              <div class="contact-fields-grid">
+
+                <div class="form-group">
+                  <label for="contactName">Full Name *</label>
+
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="name"
+                    placeholder="Your full name"
+                    autocomplete="name"
+                    required
+                  >
+                </div>
+
+
+                <div class="form-group">
+                  <label for="contactEmail">Email Address *</label>
+
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  >
+                </div>
+
+
+                <div class="form-group">
+                  <label for="contactPhone">Phone Number</label>
+
+                  <input
+                    type="tel"
+                    id="contactPhone"
+                    name="phone"
+                    placeholder="Your phone number"
+                    autocomplete="tel"
+                  >
+                </div>
+
+
+                <div class="form-group">
+                  <label for="contactCategory">Enquiry Category *</label>
+
+                  <select
+                    id="contactCategory"
+                    name="category"
+                    required
+                  >
+                    <option value="">Select a category</option>
+                    <option value="Product Enquiry">Product Enquiry</option>
+                    <option value="Order Assistance">Order Assistance</option>
+                    <option value="Delivery Enquiry">Delivery Enquiry</option>
+                    <option value="Returns and Exchanges">Returns and Exchanges</option>
+                    <option value="Payment Enquiry">Payment Enquiry</option>
+                    <option value="General Enquiry">General Enquiry</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+
+
+                <div class="form-group full-width">
+                  <label for="contactSubject">Subject *</label>
+
+                  <input
+                    type="text"
+                    id="contactSubject"
+                    name="subject"
+                    placeholder="What is your enquiry about?"
+                    required
+                  >
+                </div>
+
+
+                <div class="form-group full-width">
+
+                  <div class="contact-message-label">
+                    <label for="contactMessage">Your Message *</label>
+
+                    <span id="contactCharacterCount">0 / 1000</span>
+                  </div>
+
+                  <textarea
+                    id="contactMessage"
+                    name="message"
+                    rows="6"
+                    maxlength="1000"
+                    placeholder="Tell us how we can help..."
+                    required
+                  ></textarea>
+
+                </div>
+
+              </div>
+
+
+              <div
+                class="contact-form-message"
+                id="contactFormMessage"
+                role="status"
+                aria-live="polite"
+              ></div>
+
+
+              <button
+                type="submit"
+                class="btn btn-primary contact-submit-button"
+                id="contactSubmitButton"
+              >
+                Continue to WhatsApp
+                <span>→</span>
+              </button>
+
+
+              <p class="contact-form-disclaimer">
+                Your message will be prepared for WhatsApp.
+                No message is sent until you confirm it in WhatsApp.
+              </p>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CUSTOMER SUPPORT BANNER -->
+
+    <section class="contact-support-banner">
+
+      <div class="container">
+
+        <div class="contact-support-content">
+
+          <div>
+            <span class="eyebrow">A LITTLE MORE HELP</span>
+
+            <h2>
+              Here for the details<br>
+              that <em>matter.</em>
+            </h2>
+
+            <p>
+              Whether you're choosing a piece or checking an order,
+              we're ready to help make things clearer.
+            </p>
+          </div>
+
+          <a href="shop.html" class="btn btn-light">
+            Explore the Collection
+            <span>→</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FAQ SECTION -->
+
+    <section class="contact-faq-section section-padding">
+
+      <div class="container">
+
+        <div class="section-heading centered">
+
+          <span class="eyebrow">COMMON QUESTIONS</span>
+
+          <h2>
+            A few things you<br>
+            <em>might want to know.</em>
+          </h2>
+
+          <p>
+            Find quick answers to common shopping and order questions.
+          </p>
+
+        </div>
+
+
+        <div class="contact-faq-list">
+
+
+          <article class="contact-faq-item">
+
+            <button
+              type="button"
+              class="contact-faq-question"
+              aria-expanded="false"
+            >
+              <span>How do I place an order?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+
+            <div class="contact-faq-answer" hidden>
+              <p>
+                Browse the collection, select your preferred product
+                options and add the item to your shopping bag.
+                Continue to checkout to submit your delivery details.
+                Your order will be sent for confirmation.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="contact-faq-item">
+
+            <button
+              type="button"
+              class="contact-faq-question"
+              aria-expanded="false"
+            >
+              <span>How can I check my order status?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+
+            <div class="contact-faq-answer" hidden>
+              <p>
+                Contact us through WhatsApp and provide your order
+                reference so the team can assist with an update.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="contact-faq-item">
+
+            <button
+              type="button"
+              class="contact-faq-question"
+              aria-expanded="false"
+            >
+              <span>Do you deliver across Nigeria?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+
+            <div class="contact-faq-answer" hidden>
+              <p>
+                Delivery availability and fees should be confirmed
+                with the store before an order is finalised.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="contact-faq-item">
+
+            <button
+              type="button"
+              class="contact-faq-question"
+              aria-expanded="false"
+            >
+              <span>Can I ask about product sizes?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+
+            <div class="contact-faq-answer" hidden>
+              <p>
+                Yes. Select Product Enquiry in the contact form and
+                include the product name and size you want to ask about.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="contact-faq-item">
+
+            <button
+              type="button"
+              class="contact-faq-question"
+              aria-expanded="false"
+            >
+              <span>How do payments work?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+
+            <div class="contact-faq-answer" hidden>
+              <p>
+                Available payment arrangements are confirmed through
+                WhatsApp after an order is submitted. This demo does
+                not process online payments.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="contact-faq-item">
+
+            <button
+              type="button"
+              class="contact-faq-question"
+              aria-expanded="false"
+            >
+              <span>How can I request help with an existing order?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+
+            <div class="contact-faq-answer" hidden>
+              <p>
+                Send us a message with your order reference,
+                the name used during checkout and a short
+                description of the assistance you need.
+              </p>
+            </div>
+
+          </article>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <div class="footer-main">
+
+        <div class="footer-brand">
+
+          <a href="index.html" class="footer-logo">
+            AURELLE<span>.</span>
+          </a>
+
+          <p>
+            Thoughtfully selected fashion for
+            modern expression.
+          </p>
+
+        </div>
+
+
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">Our Story</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+
+        <div class="footer-column">
+          <h3>Customer Care</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html">Shopping Bag</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+
+
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+          <a href="#" data-social-link="instagram">Instagram</a>
+          <a href="#" data-social-link="facebook">Facebook</a>
+          <a href="#" data-social-link="tiktok">TikTok</a>
+        </div>
+
+      </div>
+
+
+      <div class="footer-bottom">
+
+        <p>
+          © <span data-current-year></span> Aurelle Fashion.
+          All rights reserved.
+        </p>
+
+        <p>Designed with intention. Made for expression.</p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- SCRIPTS -->
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/global.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/contact.js"></script>
+
+</body>
+</html>

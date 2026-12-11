@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Discover timeless fashion, elegant clothing and carefully selected pieces at Aurelle Fashion."
+  >
+
+  <meta name="theme-color" content="#FAF6F0">
+
+  <title>Aurelle Fashion | Timeless Style, Modern Elegance</title>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS FILES -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="home-page">
+
+  <!-- =========================================
+       ANNOUNCEMENT BAR
+  ========================================== -->
+
+  <div class="announcement-bar">
+    <div class="announcement-inner">
+      <p>A little elegance, delivered to your door.</p>
+
+      <a href="shop.html">
+        Discover the collection
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+
+  <!-- =========================================
+       HEADER
+  ========================================== -->
+
+  <header class="site-header">
+
+    <div class="header-container">
+
+      <!-- LOGO -->
+      <a href="index.html" class="brand-logo" aria-label="Aurelle Fashion homepage">AURELLE<span>.</span></a>
+
+      <!-- DESKTOP NAVIGATION -->
+      <nav class="desktop-navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- HEADER ACTIONS -->
+      <div class="header-actions">
+
+        <button
+          type="button"
+          class="header-search-button"
+          aria-label="Open search"
+          data-search-open
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+        </button>
+
+        <a
+          href="cart.html"
+          class="header-cart-link header-cart-button"
+          aria-label="Shopping bag"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 8h14l1 13H4L5 8Z"></path>
+            <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+          </svg>
+
+          <span class="cart-count" id="headerCartCount" data-cart-count>0</span>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle mobile-menu-button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- MOBILE NAVIGATION -->
+
+    <div class="mobile-navigation" data-mobile-menu>
+      <nav aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link active">Home</a>
+        <a href="shop.html" class="mobile-nav-link">Shop</a>
+        <a href="about.html" class="mobile-nav-link">Our Story</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+        <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+      </nav>
+    </div>
+
+  </header>
+
+
+  <!-- =========================================
+       SEARCH OVERLAY
+  ========================================== -->
+
+  <div class="search-overlay" data-search-overlay>
+
+    <div class="search-overlay-content">
+
+      <div class="search-overlay-header">
+
+        <h2>Search Aurelle</h2>
+
+        <button
+          type="button"
+          class="search-overlay-close"
+          aria-label="Close search"
+          data-search-close
+        >
+          ×
+        </button>
+
+      </div>
+
+      <form action="shop.html" method="GET" class="search-overlay-form">
+
+        <input
+          type="search"
+          name="search"
+          placeholder="What are you looking for?"
+          aria-label="Search products"
+          autocomplete="off"
+        >
+
+        <button type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+        </button>
+
+      </form>
+
+      <div class="search-suggestions">
+        <p>Explore dresses, tops, accessories and more.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================================
+       MAIN CONTENT
+  ========================================== -->
+
+  <main>
+
+    <!-- =====================================
+         HERO SECTION
+    ====================================== -->
+
+    <section class="home-hero">
+
+      <div
+        class="home-hero-background"
+        role="img"
+        aria-label="Elegant contemporary fashion editorial"
+        style="--hero-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=2000&amp;q=85');"
+      ></div>
+
+      <div class="home-hero-content">
+
+        <span class="home-hero-label">THE ART OF EVERYDAY ELEGANCE</span>
+
+        <h1 class="home-hero-title">
+          Style that speaks.
+          <br>
+          Elegance that lasts.
+        </h1>
+
+        <p class="home-hero-description">
+          Discover thoughtfully selected pieces that
+          bring confidence, sophistication and effortless
+          beauty into every moment.
+        </p>
+
+        <div class="home-hero-actions">
+
+          <a href="shop.html" class="btn btn-light">
+            Explore Collection
+            <span aria-hidden="true">→</span>
+          </a>
+
+          <a href="about.html" class="btn btn-outline">
+            Discover Our Story
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="home-hero-scroll">
+        <span>Curated for you</span>
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         BRAND INTRODUCTION
+    ====================================== -->
+
+    <section class="brand-intro">
+
+      <div class="section-container">
+
+        <div class="brand-intro-content">
+
+          <p class="brand-intro-label">WELCOME TO AURELLE</p>
+
+          <h2 class="brand-intro-title">
+            Not just what you wear.
+            <span>How you express yourself.</span>
+          </h2>
+
+          <p class="brand-intro-description">
+            We believe personal style should feel natural,
+            confident and timeless. Aurelle brings together
+            carefully selected fashion pieces designed to
+            complement your individuality.
+          </p>
+
+          <a href="about.html" class="text-link">
+            Get to know us
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         COLLECTIONS
+    ====================================== -->
+
+    <section class="collections-section">
+
+      <div class="section-container">
+
+        <div class="section-heading section-heading-split">
+
+          <div>
+            <span class="eyebrow">EXPLORE YOUR STYLE</span>
+            <h2>Shop by collection</h2>
+          </div>
+
+          <a href="shop.html" class="text-link">
+            View all collections
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+
+        <div class="collections-grid">
+
+          <!-- COLLECTION 1 -->
+
+          <a href="shop.html?category=Dresses" class="collection-card">
+
+            <img
+              class="collection-card-image"
+              src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=85"
+              alt="Elegant women's dresses"
+              loading="lazy"
+            >
+
+            <div class="collection-card-content">
+              <span class="collection-card-label">01 / COLLECTION</span>
+              <h3 class="collection-card-title">Dresses</h3>
+              <span class="collection-card-link">Explore collection</span>
+            </div>
+
+          </a>
+
+
+          <!-- COLLECTION 2 -->
+
+          <a href="shop.html?category=Tops" class="collection-card">
+
+            <img
+              class="collection-card-image"
+              src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=900&q=85"
+              alt="Contemporary women's tops"
+              loading="lazy"
+            >
+
+            <div class="collection-card-content">
+              <span class="collection-card-label">02 / COLLECTION</span>
+              <h3 class="collection-card-title">Tops</h3>
+              <span class="collection-card-link">Explore collection</span>
+            </div>
+
+          </a>
+
+
+          <!-- COLLECTION 3 -->
+
+          <a href="shop.html?category=Accessories" class="collection-card">
+
+            <img
+              class="collection-card-image"
+              src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85"
+              alt="Fashion accessories and styling"
+              loading="lazy"
+            >
+
+            <div class="collection-card-content">
+              <span class="collection-card-label">03 / COLLECTION</span>
+              <h3 class="collection-card-title">Accessories</h3>
+              <span class="collection-card-link">Explore collection</span>
+            </div>
+
+          </a>
+
+
+          <!-- COLLECTION 4 -->
+
+          <a href="shop.html?category=Outerwear" class="collection-card">
+
+            <img
+              class="collection-card-image"
+              src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=85"
+              alt="Modern outerwear fashion"
+              loading="lazy"
+            >
+
+            <div class="collection-card-content">
+              <span class="collection-card-label">04 / COLLECTION</span>
+              <h3 class="collection-card-title">Outerwear</h3>
+              <span class="collection-card-link">Explore collection</span>
+            </div>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         FEATURED PRODUCTS
+    ====================================== -->
+
+    <section class="featured-section">
+
+      <div class="section-container">
+
+        <div class="section-heading section-heading-split">
+
+          <div>
+            <span class="eyebrow">SELECTED FOR YOU</span>
+            <h2>The latest edit</h2>
+            <p>Pieces worth making room for.</p>
+          </div>
+
+          <a href="shop.html" class="text-link">
+            Shop everything
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+
+        <div class="featured-products-grid" id="featuredProductsGrid">
+
+          <!-- PRODUCTS GENERATED BY home.js -->
+
+          <div class="products-loading">
+            Discovering the collection...
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         EDITORIAL BANNER
+    ====================================== -->
+
+    <section class="editorial-banner">
+
+      <img
+        class="editorial-banner-image"
+        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85"
+        alt="Fashion editorial featuring contemporary clothing"
+        loading="lazy"
+      >
+
+      <div class="editorial-banner-content">
+
+        <p class="editorial-banner-label">THE AURELLE EDIT</p>
+
+        <h2 class="editorial-banner-title">
+          Make every
+          <span>moment yours.</span>
+        </h2>
+
+        <p class="editorial-banner-description">
+          From everyday essentials to statement pieces,
+          discover fashion that moves with you.
+        </p>
+
+        <a href="shop.html" class="btn btn-light">
+          Find Your Style
+          <span aria-hidden="true">→</span>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         WHY AURELLE
+    ====================================== -->
+
+    <section class="benefits-section">
+
+      <div class="section-container">
+
+        <div class="section-heading centered">
+
+          <span class="eyebrow">THE AURELLE EXPERIENCE</span>
+
+          <h2>
+            Thoughtful style.
+            <span>Considered details.</span>
+          </h2>
+
+        </div>
+
+
+        <div class="benefits-grid">
+
+          <article class="benefit-item">
+
+            <div class="benefit-icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M8 24 24 9l16 15"></path>
+                <path d="M14 20v19h20V20"></path>
+                <path d="M20 39V27h8v12"></path>
+              </svg>
+            </div>
+
+            <h3 class="benefit-title">Carefully Selected</h3>
+
+            <p class="benefit-description">
+              Explore pieces selected with attention
+              to style and versatility.
+            </p>
+
+          </article>
+
+
+          <article class="benefit-item">
+
+            <div class="benefit-icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M24 7 39 13v11c0 9-6 14-15 18C15 38 9 33 9 24V13L24 7Z"></path>
+                <path d="m17 24 5 5 10-11"></path>
+              </svg>
+            </div>
+
+            <h3 class="benefit-title">Secure Shopping</h3>
+
+            <p class="benefit-description">
+              A straightforward shopping experience
+              with clear order information.
+            </p>
+
+          </article>
+
+
+          <article class="benefit-item">
+
+            <div class="benefit-icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M8 15h32v23H8z"></path>
+                <path d="M8 20h32"></path>
+                <path d="M16 10v10"></path>
+                <path d="M32 10v10"></path>
+                <path d="M17 28h6"></path>
+              </svg>
+            </div>
+
+            <h3 class="benefit-title">Easy Ordering</h3>
+
+            <p class="benefit-description">
+              Browse your favourites and complete
+              your order with ease.
+            </p>
+
+          </article>
+
+
+          <article class="benefit-item">
+
+            <div class="benefit-icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M24 8v32"></path>
+                <path d="M8 24h32"></path>
+                <path d="m13 13 22 22"></path>
+                <path d="M35 13 13 35"></path>
+                <circle cx="24" cy="24" r="17"></circle>
+              </svg>
+            </div>
+
+            <h3 class="benefit-title">Timeless Style</h3>
+
+            <p class="benefit-description">
+              Discover styles designed to complement
+              different moments and occasions.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         TESTIMONIALS
+    ====================================== -->
+
+    <section class="testimonials-section">
+
+      <div class="section-container">
+
+        <div class="section-heading centered">
+
+          <span class="eyebrow">THE AURELLE COMMUNITY</span>
+
+          <h2>Words from our customers</h2>
+
+          <p>Customer experiences matter to us.</p>
+
+        </div>
+
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card">
+
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+
+            <blockquote>
+              "The collection has such a beautiful
+              selection. I love the attention to detail
+              and the overall shopping experience."
+            </blockquote>
+
+            <div class="testimonial-person">
+              <span class="author-avatar">A</span>
+
+              <div>
+                <strong>Amara O.</strong>
+                <span>Customer</span>
+              </div>
+            </div>
+
+          </article>
+
+
+          <article class="testimonial-card">
+
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+
+            <blockquote>
+              "I appreciate how easy it is to explore
+              the different collections and find
+              pieces that suit my style."
+            </blockquote>
+
+            <div class="testimonial-person">
+              <span class="author-avatar">N</span>
+
+              <div>
+                <strong>Nneka E.</strong>
+                <span>Customer</span>
+              </div>
+            </div>
+
+          </article>
+
+
+          <article class="testimonial-card">
+
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+
+            <blockquote>
+              "A lovely fashion experience with a
+              clean presentation and beautiful
+              product selections."
+            </blockquote>
+
+            <div class="testimonial-person">
+              <span class="author-avatar">T</span>
+
+              <div>
+                <strong>Tomi A.</strong>
+                <span>Customer</span>
+              </div>
+            </div>
+
+          </article>
+
+        </div>
+
+        <p class="testimonial-demo-note">
+          Sample testimonials for demonstration purposes.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         NEWSLETTER
+    ====================================== -->
+
+    <section class="newsletter-section">
+
+      <div class="newsletter-content">
+
+        <p class="newsletter-label">STAY IN THE LOOP</p>
+
+        <h2 class="newsletter-title">
+          A little inspiration,
+          delivered to your inbox.
+        </h2>
+
+        <p class="newsletter-description">
+          Subscribe to receive updates on new arrivals,
+          exclusive collections and fashion inspiration.
+        </p>
+
+        <form class="newsletter-form" data-newsletter-form>
+
+          <div class="newsletter-input-group">
+
+            <input
+              type="email"
+              name="email"
+              placeholder="Enter your email address"
+              aria-label="Email address"
+              required
+            >
+
+            <button type="submit">
+              Subscribe
+              <span aria-hidden="true">→</span>
+            </button>
+
+          </div>
+
+          <p
+            class="newsletter-message"
+            data-newsletter-message
+            aria-live="polite"
+          ></p>
+
+        </form>
+
+        <span class="newsletter-disclaimer">
+          This is a demonstration newsletter form.
+        </span>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-container">
+
+      <div class="footer-main">
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+
+          <a href="index.html" class="footer-logo">AURELLE<span>.</span></a>
+
+          <p>
+            Thoughtfully selected fashion for
+            modern expression. Discover pieces
+            that bring confidence to everyday style.
+          </p>
+
+          <div class="footer-social-links">
+            <a href="#" aria-label="Instagram" data-social-link="instagram">Instagram</a>
+            <a href="#" aria-label="Facebook" data-social-link="facebook">Facebook</a>
+            <a href="#" aria-label="TikTok" data-social-link="tiktok">TikTok</a>
+          </div>
+
+        </div>
+
+
+        <!-- SHOP LINKS -->
+
+        <div class="footer-column">
+
+          <h3>Shop</h3>
+
+          <ul>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html?category=Dresses">Dresses</a></li>
+            <li><a href="shop.html?category=Tops">Tops</a></li>
+            <li><a href="shop.html?category=Outerwear">Outerwear</a></li>
+            <li><a href="shop.html?category=Accessories">Accessories</a></li>
+          </ul>
+
+        </div>
+
+
+        <!-- INFORMATION -->
+
+        <div class="footer-column">
+
+          <h3>Information</h3>
+
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Shopping Bag</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div class="footer-column footer-contact">
+
+          <h3>Get in Touch</h3>
+
+          <p>
+            Have a question about a product or order?
+            We'd be glad to hear from you.
+          </p>
+
+          <a href="contact.html" class="footer-contact-link">
+            Contact our team →
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- FOOTER BOTTOM -->
+
+      <div class="footer-bottom">
+
+        <p>
+          © <span data-current-year>2026</span>
+          Aurelle Fashion. All rights reserved.
+        </p>
+
+        <p class="footer-credit">
+          Designed by ZEVRIONIS
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =====================================
+       BACK TO TOP
+  ====================================== -->
+
+  <button
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    data-back-to-top
+  >
+    ↑
+  </button>
+
+
+  <!-- =====================================
+       JAVASCRIPT FILES
+  ====================================== -->
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/global.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/home.js"></script>
+
+</body>
+
+</html>

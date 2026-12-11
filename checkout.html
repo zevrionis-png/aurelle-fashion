@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Complete your Aurelle Fashion order by providing delivery details and reviewing your order."
+  >
+
+  <meta name="theme-color" content="#FAF6F0">
+
+  <title>Checkout | Aurelle Fashion</title>
+
+  <!-- GOOGLE FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS FILES -->
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body class="checkout-page">
+
+  <!-- =====================================
+       ANNOUNCEMENT BAR
+  ====================================== -->
+
+  <div class="announcement-bar">
+    <p>Complimentary delivery on orders above ₦150,000</p>
+  </div>
+
+
+  <!-- =====================================
+       HEADER
+  ====================================== -->
+
+  <header class="site-header">
+
+    <div class="header-container">
+
+      <!-- LOGO -->
+      <a href="index.html" class="brand-logo" aria-label="Aurelle Fashion homepage">AURELLE<span>.</span></a>
+
+      <!-- DESKTOP NAVIGATION -->
+      <nav class="desktop-navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- HEADER ACTIONS -->
+      <div class="header-actions">
+
+        <button
+          type="button"
+          class="header-search-button"
+          aria-label="Open search"
+          data-search-open
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+        </button>
+
+        <a
+          href="cart.html"
+          class="header-cart-link header-cart-button"
+          aria-label="Shopping bag"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 8h14l1 13H4L5 8Z"></path>
+            <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+          </svg>
+
+          <span class="cart-count" id="headerCartCount" data-cart-count>0</span>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle mobile-menu-button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- MOBILE NAVIGATION -->
+
+    <div class="mobile-navigation" data-mobile-menu>
+      <nav aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="shop.html" class="mobile-nav-link">Shop</a>
+        <a href="about.html" class="mobile-nav-link">Our Story</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+        <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+      </nav>
+    </div>
+
+  </header>
+
+
+  <!-- =====================================
+       SEARCH OVERLAY
+  ====================================== -->
+
+  <div class="search-overlay" data-search-overlay>
+
+    <div class="search-overlay-content">
+
+      <div class="search-overlay-header">
+
+        <h2>Search Aurelle</h2>
+
+        <button
+          type="button"
+          class="search-overlay-close"
+          aria-label="Close search"
+          data-search-close
+        >
+          ×
+        </button>
+
+      </div>
+
+      <form action="shop.html" method="GET" class="search-overlay-form">
+
+        <input
+          type="search"
+          name="search"
+          placeholder="What are you looking for?"
+          aria-label="Search products"
+          autocomplete="off"
+        >
+
+        <button type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+        </button>
+
+      </form>
+
+      <div class="search-suggestions">
+        <p>Explore dresses, tops, accessories and more.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =====================================
+       MAIN CONTENT
+  ====================================== -->
+
+  <main>
+
+    <section class="checkout-section">
+
+      <div class="section-container">
+
+        <!-- PAGE HEADING -->
+
+        <div class="checkout-page-heading">
+
+          <nav class="checkout-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="cart.html">Shopping Bag</a>
+            <span aria-hidden="true">/</span>
+            <span>Checkout</span>
+          </nav>
+
+          <span class="eyebrow">ALMOST YOURS</span>
+
+          <h1 class="checkout-page-title">Complete Your Order</h1>
+
+          <p class="checkout-page-description">
+            Provide your delivery details and review your order
+            before submitting it.
+          </p>
+
+        </div>
+
+
+        <form id="checkoutForm" class="checkout-layout">
+
+          <!-- =================================
+               LEFT COLUMN: FORM
+          ================================== -->
+
+          <div class="checkout-form-column">
+
+            <!-- 01 DELIVERY INFORMATION -->
+
+            <section class="checkout-form-section">
+
+              <div class="checkout-section-heading">
+                <span class="checkout-section-number">01</span>
+                <h2>Delivery Information</h2>
+              </div>
+
+              <p class="checkout-section-intro">
+                Where should we deliver your order?
+              </p>
+
+              <h3 class="checkout-subheading">Contact Details</h3>
+
+              <div class="checkout-form-grid">
+
+                <div class="form-group full-width">
+                  <label for="checkoutFullName">Full Name *</label>
+                  <input
+                    type="text"
+                    id="checkoutFullName"
+                    name="fullName"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="checkoutEmail">Email Address *</label>
+                  <input
+                    type="email"
+                    id="checkoutEmail"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="checkoutPhone">Phone Number *</label>
+                  <input
+                    type="tel"
+                    id="checkoutPhone"
+                    name="phone"
+                    placeholder="0800 000 0000"
+                    autocomplete="tel"
+                    required
+                  >
+                </div>
+
+              </div>
+
+
+              <h3 class="checkout-subheading">Delivery Address</h3>
+
+              <div class="checkout-form-grid">
+
+                <div class="form-group full-width">
+                  <label for="checkoutAddress">Street Address *</label>
+                  <input
+                    type="text"
+                    id="checkoutAddress"
+                    name="address"
+                    placeholder="House number, street and area"
+                    autocomplete="street-address"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="checkoutCity">City *</label>
+                  <input
+                    type="text"
+                    id="checkoutCity"
+                    name="city"
+                    placeholder="Enter your city"
+                    autocomplete="address-level2"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="checkoutState">State *</label>
+                  <select
+                    id="checkoutState"
+                    name="state"
+                    autocomplete="address-level1"
+                    required
+                  >
+                    <option value="">Select state</option>
+                    <option value="Abia">Abia</option>
+                    <option value="Adamawa">Adamawa</option>
+                    <option value="Akwa Ibom">Akwa Ibom</option>
+                    <option value="Anambra">Anambra</option>
+                    <option value="Bauchi">Bauchi</option>
+                    <option value="Bayelsa">Bayelsa</option>
+                    <option value="Benue">Benue</option>
+                    <option value="Borno">Borno</option>
+                    <option value="Cross River">Cross River</option>
+                    <option value="Delta">Delta</option>
+                    <option value="Ebonyi">Ebonyi</option>
+                    <option value="Edo">Edo</option>
+                    <option value="Ekiti">Ekiti</option>
+                    <option value="Enugu">Enugu</option>
+                    <option value="FCT">FCT</option>
+                    <option value="Gombe">Gombe</option>
+                    <option value="Imo">Imo</option>
+                    <option value="Jigawa">Jigawa</option>
+                    <option value="Kaduna">Kaduna</option>
+                    <option value="Kano">Kano</option>
+                    <option value="Katsina">Katsina</option>
+                    <option value="Kebbi">Kebbi</option>
+                    <option value="Kogi">Kogi</option>
+                    <option value="Kwara">Kwara</option>
+                    <option value="Lagos">Lagos</option>
+                    <option value="Nasarawa">Nasarawa</option>
+                    <option value="Niger">Niger</option>
+                    <option value="Ogun">Ogun</option>
+                    <option value="Ondo">Ondo</option>
+                    <option value="Osun">Osun</option>
+                    <option value="Oyo">Oyo</option>
+                    <option value="Plateau">Plateau</option>
+                    <option value="Rivers">Rivers</option>
+                    <option value="Sokoto">Sokoto</option>
+                    <option value="Taraba">Taraba</option>
+                    <option value="Yobe">Yobe</option>
+                    <option value="Zamfara">Zamfara</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="checkoutPostalCode">Postal Code</label>
+                  <input
+                    type="text"
+                    id="checkoutPostalCode"
+                    name="postalCode"
+                    placeholder="Optional"
+                    autocomplete="postal-code"
+                  >
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="checkoutDeliveryNote">Delivery Instructions</label>
+                  <textarea
+                    id="checkoutDeliveryNote"
+                    name="deliveryNote"
+                    rows="4"
+                    placeholder="Landmarks or additional delivery information..."
+                  ></textarea>
+                </div>
+
+              </div>
+
+            </section>
+
+
+            <!-- 02 PAYMENT METHOD -->
+
+            <section class="checkout-form-section">
+
+              <div class="checkout-section-heading">
+                <span class="checkout-section-number">02</span>
+                <h2>Payment Method</h2>
+              </div>
+
+              <p class="checkout-section-intro">
+                Choose how you would like to pay.
+              </p>
+
+              <div class="checkout-payment-options">
+
+                <label class="checkout-payment-option">
+
+                  <input
+                    type="radio"
+                    name="paymentMethod"
+                    value="Bank Transfer"
+                    required
+                  >
+
+                  <span class="checkout-payment-option-content">
+                    <span class="checkout-payment-option-title">Bank Transfer</span>
+                    <span class="checkout-payment-option-description">
+                      Receive payment instructions after submitting.
+                    </span>
+                  </span>
+
+                </label>
+
+                <label class="checkout-payment-option">
+
+                  <input
+                    type="radio"
+                    name="paymentMethod"
+                    value="Pay on Delivery"
+                  >
+
+                  <span class="checkout-payment-option-content">
+                    <span class="checkout-payment-option-title">Pay on Delivery</span>
+                    <span class="checkout-payment-option-description">
+                      Subject to store confirmation and availability.
+                    </span>
+                  </span>
+
+                </label>
+
+              </div>
+
+              <p class="checkout-delivery-note">
+                Payment arrangements will be confirmed through
+                WhatsApp. No online payment is processed on this page.
+              </p>
+
+            </section>
+
+
+            <!-- AGREEMENT -->
+
+            <label class="checkout-agreement">
+
+              <input
+                type="checkbox"
+                id="checkoutAgreement"
+                required
+              >
+
+              <span>
+                I confirm that my delivery information is correct
+                and understand that my order requires confirmation.
+              </span>
+
+            </label>
+
+          </div>
+
+
+          <!-- =================================
+               RIGHT COLUMN: ORDER SUMMARY
+          ================================== -->
+
+          <aside class="checkout-summary-column">
+
+            <div class="checkout-summary">
+
+              <div class="checkout-summary-header">
+
+                <h2 class="checkout-summary-title">Order Summary</h2>
+
+                <a href="cart.html" class="checkout-edit-link">Edit Bag</a>
+
+              </div>
+
+              <div
+                class="checkout-order-items"
+                id="checkoutOrderItems"
+              >
+                <!-- Order items rendered by checkout.js -->
+              </div>
+
+              <div class="checkout-summary-totals">
+
+                <div class="checkout-summary-row">
+                  <span>Subtotal</span>
+                  <strong id="checkoutSubtotal">₦0</strong>
+                </div>
+
+                <div class="checkout-summary-row">
+                  <span>Delivery</span>
+                  <strong id="checkoutShipping">₦0</strong>
+                </div>
+
+                <div class="checkout-summary-row">
+                  <span>Discount</span>
+                  <strong id="checkoutDiscount">₦0</strong>
+                </div>
+
+                <div class="checkout-summary-row checkout-summary-total">
+                  <span>Total</span>
+                  <strong id="checkoutTotal">₦0</strong>
+                </div>
+
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-primary checkout-place-order"
+                id="checkoutPlaceOrder"
+              >
+                Submit Order
+                <span aria-hidden="true">→</span>
+              </button>
+
+              <div
+                class="checkout-success-message"
+                id="checkoutSuccessMessage"
+                hidden
+                role="status"
+              ></div>
+
+              <div class="checkout-security-note">
+                <p>
+                  Your order details are prepared for confirmation
+                  through Aurelle's WhatsApp contact.
+                </p>
+              </div>
+
+              <a href="cart.html" class="checkout-return-link">
+                ← Return to shopping bag
+              </a>
+
+            </div>
+
+          </aside>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-container">
+
+      <div class="footer-main">
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+
+          <a href="index.html" class="footer-logo">AURELLE<span>.</span></a>
+
+          <p>
+            Thoughtfully selected fashion for
+            modern expression. Discover pieces
+            that bring confidence to everyday style.
+          </p>
+
+          <div class="footer-social-links">
+            <a href="#" aria-label="Instagram" data-social-link="instagram">Instagram</a>
+            <a href="#" aria-label="Facebook" data-social-link="facebook">Facebook</a>
+            <a href="#" aria-label="TikTok" data-social-link="tiktok">TikTok</a>
+          </div>
+
+        </div>
+
+
+        <!-- SHOP LINKS -->
+
+        <div class="footer-column">
+
+          <h3>Shop</h3>
+
+          <ul>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html?category=Dresses">Dresses</a></li>
+            <li><a href="shop.html?category=Tops">Tops</a></li>
+            <li><a href="shop.html?category=Accessories">Accessories</a></li>
+          </ul>
+
+        </div>
+
+
+        <!-- INFORMATION -->
+
+        <div class="footer-column">
+
+          <h3>Information</h3>
+
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Shopping Bag</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div class="footer-column footer-contact">
+
+          <h3>Get in Touch</h3>
+
+          <p>
+            Have a question about a product or order?
+            We'd be glad to hear from you.
+          </p>
+
+          <a href="contact.html" class="footer-contact-link">
+            Contact our team →
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- FOOTER BOTTOM -->
+
+      <div class="footer-bottom">
+
+        <p>
+          © <span data-current-year>2026</span>
+          Aurelle Fashion. All rights reserved.
+        </p>
+
+        <p class="footer-credit">
+          Designed by ZEVRIONIS
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =====================================
+       BACK TO TOP
+  ====================================== -->
+
+  <button
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    data-back-to-top
+  >
+    ↑
+  </button>
+
+
+  <!-- =====================================
+       JAVASCRIPT FILES
+  ====================================== -->
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/global.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/checkout.js"></script>
+
+</body>
+
+</html>
