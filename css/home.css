@@ -1,0 +1,1061 @@
+
+/* =========================================
+   AURELLE FASHION — HOME PAGE
+========================================= */
+
+/* HERO SECTION */
+
+.home-hero {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--color-sand);
+}
+
+.home-hero-background {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(43, 31, 26, 0.78) 0%,
+      rgba(43, 31, 26, 0.48) 45%,
+      rgba(43, 31, 26, 0.08) 100%
+    ),
+    var(--hero-image) center / cover no-repeat;
+}
+
+.home-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 100px 30px;
+  color: var(--color-white);
+}
+
+.home-hero-label {
+  display: inline-block;
+  margin-bottom: 22px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-champagne);
+}
+
+.home-hero-title {
+  max-width: 650px;
+  margin-bottom: 24px;
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 7vw, 88px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.home-hero-description {
+  max-width: 470px;
+  margin-bottom: 34px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.home-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.home-hero-scroll {
+  position: absolute;
+  right: 40px;
+  bottom: 35px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-white);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.home-hero-scroll::before {
+  content: "";
+  width: 35px;
+  height: 1px;
+  background: var(--color-champagne);
+}
+
+/* BRAND INTRODUCTION */
+
+.brand-intro {
+  padding: 100px 0;
+  text-align: center;
+  background: var(--color-ivory);
+}
+
+.brand-intro-content {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.brand-intro-label {
+  margin-bottom: 20px;
+  color: var(--color-terracotta);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.brand-intro-title {
+  margin-bottom: 24px;
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.brand-intro-description {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--color-text-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* COLLECTIONS */
+
+.collections-section {
+  padding: 90px 0;
+  background: var(--color-white);
+}
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.collection-card {
+  position: relative;
+  min-height: 430px;
+  overflow: hidden;
+  background: var(--color-sand);
+}
+
+.collection-card-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.collection-card:hover .collection-card-image {
+  transform: scale(1.06);
+}
+
+.collection-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(20, 15, 12, 0.72),
+    transparent 65%
+  );
+}
+
+.collection-card-content {
+  position: absolute;
+  right: 25px;
+  bottom: 30px;
+  left: 25px;
+  z-index: 2;
+  color: var(--color-white);
+}
+
+.collection-card-label {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--color-champagne);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.collection-card-title {
+  margin-bottom: 14px;
+  font-family: var(--font-heading);
+  font-size: 31px;
+  font-weight: 500;
+}
+
+.collection-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-white);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.collection-card-link::after {
+  content: "→";
+  transition: transform 0.25s ease;
+}
+
+.collection-card-link:hover::after {
+  transform: translateX(5px);
+}
+
+/* FEATURED PRODUCTS */
+
+.featured-section {
+  padding: 100px 0;
+  background: var(--color-ivory);
+}
+
+.featured-products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  position: relative;
+  min-width: 0;
+}
+
+.product-card-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-sand);
+  aspect-ratio: 3 / 4;
+}
+
+.product-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.product-card:hover .product-card-image {
+  transform: scale(1.05);
+}
+
+.product-card-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  padding: 7px 11px;
+  background: var(--color-white);
+  color: var(--color-espresso);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.product-card-actions {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover .product-card-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.product-card-actions button {
+  flex: 1;
+  min-height: 42px;
+  border: none;
+  background: var(--color-white);
+  color: var(--color-espresso);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.product-card-actions button:hover {
+  background: var(--color-espresso);
+  color: var(--color-white);
+}
+
+.product-card-info {
+  padding: 17px 2px;
+}
+
+.product-card-category {
+  margin-bottom: 7px;
+  color: var(--color-text-muted);
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.product-card-name {
+  margin-bottom: 8px;
+  color: var(--color-espresso);
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.product-card-name a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-card-price {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.product-card-old-price {
+  color: var(--color-text-muted);
+  font-size: 11px;
+  font-weight: 400;
+  text-decoration: line-through;
+}
+
+.featured-section-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 45px;
+}
+
+/* EDITORIAL BANNER */
+
+.editorial-banner {
+  position: relative;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--color-espresso);
+}
+
+.editorial-banner-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.editorial-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(30, 21, 17, 0.82),
+    rgba(30, 21, 17, 0.2)
+  );
+}
+
+.editorial-banner-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 90px 30px;
+  color: var(--color-white);
+}
+
+.editorial-banner-label {
+  margin-bottom: 18px;
+  color: var(--color-champagne);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.editorial-banner-title {
+  max-width: 550px;
+  margin-bottom: 20px;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.editorial-banner-description {
+  max-width: 430px;
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* STORE BENEFITS */
+
+.benefits-section {
+  padding: 75px 0;
+  background: var(--color-white);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.benefit-item {
+  padding: 15px;
+  text-align: center;
+}
+
+.benefit-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  color: var(--color-terracotta);
+  font-size: 19px;
+}
+
+.benefit-title {
+  margin-bottom: 9px;
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.benefit-description {
+  color: var(--color-text-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* TESTIMONIALS */
+
+.testimonials-section {
+  padding: 100px 0;
+  background: var(--color-sand);
+  text-align: center;
+}
+
+.testimonials-content {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.testimonial-quote {
+  margin: 30px 0;
+  color: var(--color-espresso);
+  font-family: var(--font-heading);
+  font-size: clamp(23px, 3vw, 34px);
+  line-height: 1.5;
+}
+
+.testimonial-author {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.testimonial-role {
+  margin-top: 6px;
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.testimonial-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.testimonial-controls button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-espresso);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.testimonial-controls button:hover {
+  background: var(--color-espresso);
+  color: var(--color-white);
+}
+
+.testimonial-dots {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.testimonial-dot {
+  width: 7px;
+  height: 7px;
+  border: none;
+  border-radius: 50%;
+  background: #C8BCAF;
+  cursor: pointer;
+}
+
+.testimonial-dot.active {
+  width: 20px;
+  border-radius: 10px;
+  background: var(--color-terracotta);
+}
+
+/* NEWSLETTER */
+
+.newsletter-section {
+  padding: 85px 20px;
+  background: var(--color-espresso);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.newsletter-content {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.newsletter-label {
+  margin-bottom: 15px;
+  color: var(--color-champagne);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.newsletter-title {
+  margin-bottom: 15px;
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 500;
+}
+
+.newsletter-description {
+  margin-bottom: 28px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.newsletter-form {
+  display: flex;
+  max-width: 500px;
+  margin: 0 auto;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px 5px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: 13px;
+}
+
+.newsletter-form input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.newsletter-form button {
+  padding: 0 15px;
+  border: none;
+  background: transparent;
+  color: var(--color-champagne);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.newsletter-message {
+  margin-top: 15px;
+  font-size: 12px;
+}
+
+/* HOME PAGE RESPONSIVE */
+
+@media (max-width: 1024px) {
+  .home-hero {
+    min-height: 600px;
+  }
+
+  .collections-grid {
+    gap: 16px;
+  }
+
+  .collection-card {
+    min-height: 370px;
+  }
+
+  .featured-products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 35px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-hero {
+    min-height: 570px;
+  }
+
+  .home-hero-background {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(43, 31, 26, 0.76),
+        rgba(43, 31, 26, 0.35)
+      ),
+      var(--hero-image) center / cover no-repeat;
+  }
+
+  .home-hero-content {
+    padding: 85px 24px;
+  }
+
+  .home-hero-title {
+    max-width: 520px;
+    font-size: clamp(43px, 9vw, 66px);
+  }
+
+  .home-hero-scroll {
+    right: 24px;
+    bottom: 25px;
+  }
+
+  .brand-intro {
+    padding: 75px 20px;
+  }
+
+  .collections-section,
+  .featured-section,
+  .testimonials-section {
+    padding: 75px 0;
+  }
+
+  .collections-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .collection-card {
+    min-height: 340px;
+  }
+
+  .featured-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
+  }
+
+  .product-card-actions {
+    opacity: 1;
+    transform: none;
+  }
+
+  .product-card-actions button {
+    min-height: 38px;
+    font-size: 9px;
+  }
+
+  .editorial-banner {
+    min-height: 440px;
+  }
+
+  .editorial-banner-content {
+    padding: 75px 24px;
+  }
+
+  .benefits-section {
+    padding: 60px 0;
+  }
+
+  .newsletter-section {
+    padding: 70px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-hero {
+    min-height: 520px;
+  }
+
+  .home-hero-content {
+    padding: 70px 20px;
+  }
+
+  .home-hero-title {
+    font-size: 43px;
+    letter-spacing: -1px;
+  }
+
+  .home-hero-description {
+    font-size: 13px;
+  }
+
+  .home-hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+    max-width: 220px;
+  }
+
+  .home-hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .home-hero-scroll {
+    display: none;
+  }
+
+  .brand-intro {
+    padding: 65px 20px;
+  }
+
+  .brand-intro-title {
+    font-size: 32px;
+  }
+
+  .collections-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .collection-card {
+    min-height: 390px;
+  }
+
+  .featured-products-grid {
+    gap: 18px 12px;
+  }
+
+  .product-card-name {
+    font-size: 16px;
+  }
+
+  .product-card-info {
+    padding: 13px 1px;
+  }
+
+  .product-card-actions {
+    right: 7px;
+    bottom: 7px;
+    left: 7px;
+  }
+
+  .product-card-actions button {
+    min-height: 34px;
+    padding: 5px;
+    font-size: 8px;
+  }
+
+  .editorial-banner {
+    min-height: 390px;
+  }
+
+  .editorial-banner-title {
+    font-size: 37px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 10px;
+  }
+
+  .benefit-item {
+    padding: 8px 5px;
+  }
+
+  .benefit-title {
+    font-size: 16px;
+  }
+
+  .benefit-description {
+    font-size: 11px;
+  }
+
+  .testimonials-section {
+    padding: 65px 20px;
+  }
+
+  .testimonial-quote {
+    font-size: 23px;
+  }
+
+  .newsletter-section {
+    padding: 60px 18px;
+  }
+
+  .newsletter-form input {
+    font-size: 12px;
+  }
+
+  .newsletter-form button {
+    padding: 0 8px;
+    font-size: 9px;
+  }
+}
+
+
+/* =====================================================
+   FIXES — ADDED AT THE END OF THE FILE
+===================================================== */
+
+/* HERO */
+
+.home-hero .btn-outline {
+  color: var(--color-white);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.home-hero .btn-outline:hover {
+  color: var(--color-primary);
+  background: var(--color-white);
+  border-color: var(--color-white);
+}
+
+/* BRAND INTRODUCTION */
+
+.brand-intro .text-link {
+  margin-top: 30px;
+}
+
+.brand-intro-title span {
+  display: block;
+  color: var(--color-terracotta);
+}
+
+/* COLLECTIONS: four cards, four columns on desktop */
+
+.collection-card {
+  display: block;
+}
+
+@media (min-width: 1025px) {
+  .collections-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* FEATURED PRODUCTS */
+
+.products-loading {
+  grid-column: 1 / -1;
+  padding: 60px 0;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+/* EDITORIAL BANNER */
+
+.editorial-banner-label {
+  display: block;
+}
+
+.editorial-banner-title span {
+  display: block;
+  color: var(--color-champagne);
+}
+
+/* BENEFITS */
+
+.benefit-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* TESTIMONIALS: three cards */
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.testimonial-card {
+  padding: 32px 28px;
+  text-align: left;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+}
+
+.testimonial-stars {
+  color: var(--color-gold);
+  letter-spacing: 3px;
+}
+
+.testimonial-card blockquote {
+  margin: 18px 0 26px;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--color-espresso);
+}
+
+.testimonial-person {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.testimonial-person strong {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.testimonial-person span:not(.author-avatar) {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.author-avatar {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  background: var(--color-terracotta);
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.testimonial-demo-note {
+  margin-top: 30px;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* NEWSLETTER */
+
+.newsletter-label {
+  display: block;
+}
+
+.newsletter-form {
+  display: block;
+  border-bottom: none;
+}
+
+.newsletter-input-group {
+  display: flex;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.newsletter-message:empty {
+  display: none;
+}
+
+.newsletter-disclaimer {
+  display: block;
+  margin-top: 18px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 11px;
+}
+
+/* PRODUCT CARDS (built by home.js) */
+
+.product-card-image-wrapper > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.product-card-actions a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  background: var(--color-white);
+  color: var(--color-espresso);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.product-card-actions a:hover {
+  background: var(--color-espresso);
+  color: var(--color-white);
+}
+
+.featured-products-grid .empty-state {
+  grid-column: 1 / -1;
+}
+
+.newsletter-message.success {
+  margin-top: 14px;
+  color: #BFE3C7;
+  font-size: var(--font-size-sm);
+}
+
+.newsletter-message.error {
+  margin-top: 14px;
+  color: #F5B7B1;
+  font-size: var(--font-size-sm);
+}
